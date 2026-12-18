@@ -1,0 +1,43 @@
+<strings>
+
+    <string id="AppName">YourSugarInRange</string>
+
+    <string id="style">Graph style</string>
+    <string id="graphColor">Graph color</string>
+    <string id="blue">Blue</string>
+    <string id="red">Red</string>
+    <string id="green">Green</string>
+    <string id="yellow">Yellow</string>
+    <string id="white">White</string>
+    <string id="flagStyle">Flag</string>
+    <string id="flagFrance">France</string>
+    <string id="flagItaly">Italy</string>
+    <string id="flagGermany">Germany</string>
+    <string id="flagUS">United States</string>
+    <string id="flagUK">United Kingdom</string>
+    <string id="flagSpain">Spain</string>
+    <string id="flagAustralia">Australia</string>
+    <string id="flagLGBT">LGBTQ+ rainbow</string>
+    <string id="serverIpS">xDrip server IP address</string>
+    <string id="serverPortS">xDrip server TCP port</string>
+    <string id="graphThicknessS">Graph thickness</string>
+    <string id="graphThicknessHelp">Line width for curves or dot radius for dots, in pixels (1–5).</string>
+
+    <string id="is12HourFormatS">Use 12-hour time</string>
+    <string id="maxGoodSgvS">Upper target glucose limit (mg/dL)</string>
+    <string id="minGoodSgvS">Lower target glucose limit (mg/dL)</string>
+    <string id="valuesInScreenS">Maximum plotted readings</string>
+    <string id="timeWindow">Graph time window (min)</string>
+    <string id="timeWindowHelp">Choose how many minutes of readings to show (60–240).</string>
+    <string id="timeWindowError">Enter a value from 60 to 240 minutes.</string>
+
+    <string id="maxGoodSgvError">Enter a value from 150 to 200.</string>
+    <string id="minGoodSgvError">Enter a value from 60 to 100.</string>
+    <string id="valuesInScreenError">Enter a whole number from 2 to 64.</string>
+
+    <string id="is12HourFormatHelp">Use 12-hour time when enabled; otherwise use 24-hour time.</string>
+    <string id="maxGoodSgvHelp">Enter a value from 150 to 200 (mg/dL).</string>
+    <string id="minGoodSgvHelp">Enter a value from 60 to 100 (mg/dL).</string>
+    <string id="valuesInScreenHelp">Enter a whole number from 2 to 64.</string>
+
+</strings>

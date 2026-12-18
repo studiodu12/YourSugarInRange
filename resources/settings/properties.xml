@@ -1,0 +1,19 @@
+<properties>
+
+    <property id="style" type="number">0</property>
+    <property id="graphColor" type="number">0xff0000</property>
+    <property id="graphThickness" type="number">1</property>
+    <property id="flagStyle" type="number">0</property>
+    <property id="serverIp" type="string">127.0.0.1</property>
+    <property id="serverPort" type="number">17580</property>
+
+    <property id="is12HourFormat" type="boolean">false</property>
+    <property id="timeWindow" type="float">240</property>
+    <property id="maxGoodSgvSetting" type="float">180</property>
+    <property id="minGoodSgvSetting" type="float">80</property>
+
+    <property id="maxGoodSgv" type="number">180</property>
+    <property id="minGoodSgv" type="number">80</property>
+    <property id="valuesInScreen" type="number">80</property>
+
+</properties>

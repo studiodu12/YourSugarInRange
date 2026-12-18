@@ -1,0 +1,4 @@
+<fonts>
+    <font id="id_arrows_font" filename="arrows.fnt" filter="↑↓→↗↘x"/>
+    <font id="id_impact_font" filename="impact.fnt"/>
+</fonts>

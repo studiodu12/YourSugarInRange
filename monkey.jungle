@@ -1,0 +1,7 @@
+project.manifest = manifest.xml
+round-454x454.resourcePath = $(round-454x454.resourcePath);resources-large
+round-416x416.resourcePath = $(round-416x416.resourcePath);resources-large
+round-390x390.resourcePath = $(round-390x390.resourcePath);resources-large
+round-390x390.resourcePath = $(round-390x390.resourcePath);resources-large
+
+round-208x208.resourcePath = $(round-208x208.resourcePath);resources-small

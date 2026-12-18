@@ -1,0 +1,23 @@
+<layout id="WatchFace">
+    <drawable id="SgvGraphId" class="SgvGraph">
+        <param name="locX">130</param>
+        <param name="locY">112</param>
+        <param name="width">100</param>
+        <param name="height">70</param>
+    </drawable>
+    <label id="HourLabel" x="28%" y="18%" font="@Fonts.id_impact_font_90" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_WHITE" />
+    <label id="MinuteLabel" x="72%" y="18%" font="@Fonts.id_impact_font_90" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_WHITE" />
+    <label id="DateLabel" x="50%" y="22%" font="Graphics.FONT_XTINY" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_WHITE" />
+    <label id="SugarLabel" x="20%" y="47%" font="Graphics.FONT_XTINY" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_WHITE" />
+    <label id="SugarArrow" x="40%" y="47%" font="@Fonts.id_arrows_font" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_WHITE" />
+    <label id="AgeLabel" x="20%" y="57%" font="Graphics.FONT_XTINY" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_WHITE"/>
+    <label id="DeltaLabel" x="40%" y="57%" font="Graphics.FONT_XTINY" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_WHITE" />
+    <label id="HeartRateLabel" x="55%" y="4%" font="Graphics.FONT_XTINY" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_WHITE" /> 
+    <bitmap id="HeartIcon" x="37%" y="3%" filename="../drawables/heart_large.png" />
+    <label id="StepsLabel" x="73%" y="72%" font="Graphics.FONT_XTINY" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_WHITE" />
+    <bitmap id="FootprintIcon" x="180" y="82%" filename="../drawables/footprint_large.png" />
+    <label id="BatteryLabel" x="27%" y="72%" font="Graphics.FONT_XTINY" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_WHITE" />
+    <label id="TempLabel" x="50%" y="72%" font="Graphics.FONT_XTINY" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_WHITE" />
+    <bitmap id="WeatherIconId" x="118" y="82%" filename="../../resources/drawables/sunny.png" />
+
+</layout>

@@ -1,0 +1,12 @@
+<drawables>
+    <bitmap id="LauncherIcon" filename="launcher_icon.png" />
+    <bitmap id="foots" filename="footprint.png" />
+    <bitmap id="heart" filename="heart.png" />
+    <bitmap id="WeatherSun" filename="sunny.png" />
+    <bitmap id="WeatherCloud" filename="cloudy.png" />
+    <bitmap id="WeatherNight" filename="moon.png" />
+    <bitmap id="WeatherStorm" filename="storm.png" />
+    <bitmap id="WeatherRain" filename="rainy.png" />
+    <bitmap id="WeatherSunCloud" filename="partly_cloudy.png" />
+    <bitmap id="WeatherNightCloud" filename="partly_cloudy_night.png" />
+</drawables>

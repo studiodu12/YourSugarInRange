@@ -1,0 +1,7 @@
+bin/
+*.der
+developer_key*
+.vscode/
+.DS_Store
+YourSugarInRange-settings.json
+description.txt

@@ -1,0 +1,25 @@
+<layout id="WatchFace">
+    <drawable id="SgvGraphId" class="SgvGraph">
+        <param name="locX">130</param>
+        <param name="locY">112</param>
+        <param name="width">100</param>
+        <param name="height">70</param>
+    </drawable>
+<!--    <label id="HourLabel" x="40%" y="20%" font="Graphics.FONT_NUMBER_THAI_HOT" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_WHITE" /> -->
+    <label id="HourLabel" x="28%" y="16%" font="@Fonts.id_impact_font" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_WHITE" />
+    <label id="MinuteLabel" x="72%" y="16%" font="@Fonts.id_impact_font" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_WHITE" />
+<!--    <label id="SecondLabel" x="85%" y="67%" font="Graphics.FONT_TINY" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_WHITE" /> -->
+    <label id="DateLabel" x="50%" y="18%" font="Graphics.FONT_TINY" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_WHITE" />
+    <label id="SugarLabel" x="20%" y="45%" font="Graphics.FONT_TINY" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_WHITE" />
+    <label id="SugarArrow" x="40%" y="45%" font="@Fonts.id_arrows_font" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_WHITE" />
+    <label id="AgeLabel" x="20%" y="55%" font="Graphics.FONT_TINY" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_WHITE"/>
+    <label id="DeltaLabel" x="40%" y="55%" font="Graphics.FONT_TINY" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_WHITE" />
+    <label id="HeartRateLabel" x="55%" y="2%" font="Graphics.FONT_TINY" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_WHITE" /> 
+    <bitmap id="HeartIcon" x="37%" y="3%" filename="../drawables/heart.png" />
+    <label id="StepsLabel" x="73%" y="70%" font="Graphics.FONT_TINY" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_WHITE" />
+    <bitmap id="FootprintIcon" x="180" y="80%" filename="../drawables/footprint.png" />
+    <label id="BatteryLabel" x="27%" y="70%" font="Graphics.FONT_TINY" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_WHITE" />
+    <label id="TempLabel" x="50%" y="70%" font="Graphics.FONT_TINY" justification="Graphics.TEXT_JUSTIFY_CENTER" color="Graphics.COLOR_WHITE" />
+    <bitmap id="WeatherIconId" x="118" y="80%" filename="../drawables/sunny.png" />
+
+</layout>
